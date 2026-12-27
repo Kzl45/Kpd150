@@ -66,8 +66,6 @@ local Rules = {
 	{ids = {112269321366473}, url = "https://66mods-assets.pages.dev/repos/66buncer/Rivals-Pack-Assets/crossbow_loading_start.ogg"},
 	{ids = {76155503538875}, url = "https://66mods-assets.pages.dev/repos/66buncer/Rivals-Pack-Assets/crossbow_loading_end.ogg"},
 	{ids = {13270206222, 13270206087}, url = "https://66mods-assets.pages.dev/repos/66buncer/Rivals-Pack-Assets/sniper_candidate_enderdragon_hit.ogg"},
-
-	-- ====================== UI ======================
 	{ids = {13220167337}, url = "https://raw.githubusercontent.com/66buncer/Rivals-Pack-Assets/main/item_slot_1_grey.png"},
 	{ids = {13188242420}, url = "https://raw.githubusercontent.com/66buncer/Rivals-Pack-Assets/main/item_slot_2_red.png"},
 	{ids = {13220167472}, url = "https://raw.githubusercontent.com/66buncer/Rivals-Pack-Assets/main/item_slot_3_blue.png"},
@@ -80,10 +78,7 @@ local Rules = {
 	{ids = {116941545385923}, url = "https://raw.githubusercontent.com/66buncer/Rivals-Pack-Assets/main/nem.png"},
 	{ids = {8276600102}, url = "https://raw.githubusercontent.com/66buncer/Rivals-Pack-Assets/main/heart_hp.png"},
 	{ids = {126928245743331}, url = "https://raw.githubusercontent.com/66buncer/Rivals-Pack-Assets/main/killfeed_headshot_skull.png"},
-
-	-- X roja SOLO para botones de salir/cerrar
 	{ids = {17838290166, 17619444538, 108220438104376}, url = "https://raw.githubusercontent.com/66buncer/Rivals-Pack-Assets/main/icon_x.png"},
-
 	{ids = {17838317115}, url = "https://raw.githubusercontent.com/66buncer/Rivals-Pack-Assets/main/icon_plus.png"},
 	{ids = {17562685319}, url = "https://raw.githubusercontent.com/66buncer/Rivals-Pack-Assets/main/icon_back_arrow.png"},
 	{ids = {113844621753627}, url = "https://raw.githubusercontent.com/66buncer/Rivals-Pack-Assets/main/icon_next_arrow.png"},
@@ -148,5 +143,3 @@ end
 game.DescendantAdded:Connect(function(obj)
 	task.defer(apply, obj)
 end)
-
-print("Script listo - X roja solo en botones de salir")
