@@ -11,7 +11,7 @@ task.spawn(function()
         end
     end)
 end)
-
+local CustomFont = Font.new("rbxassetid://12187369046")
 local Players          = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
 local RunService       = game:GetService("RunService")
