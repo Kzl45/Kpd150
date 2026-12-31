@@ -1,5 +1,3 @@
-
-
 														if getgenv().elisium then
 															print(v83[98])
 															return
